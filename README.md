@@ -1,26 +1,24 @@
-# Woyage AI - Image Gallery (Next.js + Tailwind)
+# 🖼️ Woyage AI - Image Gallery (Next.js + Tailwind)
 
-This is a minimal Next.js (App Router) project for the **Woyage AI Frontend Engineer exercise**.
-It fetches images from the Picsum API and provides a responsive gallery with a modal slider.
+This project is a **responsive image gallery** built with **Next.js (App Router)** and **Tailwind CSS** as part of the **Woyage AI Frontend Engineer Exercise**.  
+It fetches images from the **Picsum API** and displays them in a clean grid layout with a modal image viewer and navigation controls.
 
-## Features
-- Next.js (App Router)
-- Tailwind CSS
-- Fetch images from Picsum
-- Responsive grid gallery
-- Modal slider with keyboard navigation
+---
 
-## Setup (locally)
-1. Extract the zip and `cd` into the project folder.
-2. Run `npm install`
-3. Run `npm run dev`
-4. Open `http://localhost:3000`
+## 🚀 Features
 
-## Files of interest
-- `app/page.jsx` — main page
-- `components/Gallery.jsx` — gallery component (fetch + grid)
-- `components/ImageModal.jsx` — modal slider
-- `utils/fetchImages.js` — API helper
+- Responsive gallery layout using Tailwind CSS  
+- Modal slider for full-size image viewing  
+- Keyboard navigation support (←, →, Esc)  
+- API integration with [Picsum Photos](https://picsum.photos/v2/list)  
+- Loading and error handling states  
+- Built with Next.js (App Router) for modern routing  
 
-### Notes
-- This archive does **not** run `npm install` here. Install dependencies locally before running.
+---
+
+## ⚙️ Setup Instructions
+
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/TanishqSharma22/woyage-image-gallery.git
+   cd woyage-image-gallery
